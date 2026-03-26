@@ -1,0 +1,13 @@
+{
+  "name": "light-mcp",
+  "description": "Connect Claude Code to Light's financial platform via MCP. Query bills, vendors, cards, expenses, and more.",
+  "version": "1.0.0",
+  "mcpServers": {
+    "light": {
+      "url": "https://api.light.inc/rest/ext/mcp",
+      "headers": {
+        "Authorization": "Bearer ${LIGHT_MCP_TOKEN}"
+      }
+    }
+  }
+}
