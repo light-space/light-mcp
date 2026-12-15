@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "light": {
+      "url": "https://api.light.inc/mcp"
+    }
+  }
+}

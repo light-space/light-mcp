@@ -68,6 +68,16 @@ The plugin registers Light's remote MCP server (`https://api.light.inc/rest/ext/
 - **Policy** — query company policies
 - **Help articles** — browse Light platform documentation
 
+## Google Antigravity
+
+`plugins/antigravity` is the same Light MCP server packaged as a Google Antigravity plugin. It signs in with your Light account in the browser, so no token is needed.
+
+```sh
+agy plugin install https://github.com/light-space/light-mcp/tree/main/plugins/antigravity
+```
+
+Then open `/plugin` in `agy`, pick **light** and choose **Sign in**.
+
 ## Links
 
 - [Connect your AI assistant to Light](https://help.light.inc/ai-features/how-to-use-light-mcp) — full setup guide

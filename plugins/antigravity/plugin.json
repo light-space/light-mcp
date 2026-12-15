@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "light",
+  "displayName": "Light",
+  "description": "Work with your Light finance data: bills, invoices, cards, ledger, reports and Light's own playbooks. Sign in with your Light account.",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "author": { "name": "Light", "url": "https://light.inc" },
+  "homepage": "https://light.inc",
+  "repository": "https://github.com/light-space/light-mcp",
+  "license": "MIT",
+  "keywords": ["finance", "accounting", "erp", "invoices", "mcp"],
+  "suggestedPrompts": [
+    "Which bills are due this week?",
+    "Summarise last month's card spend by team",
+    "How do I set up an approval flow in Light?"
+  ]
+}
