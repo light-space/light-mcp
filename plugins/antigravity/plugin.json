@@ -3,7 +3,7 @@
   "name": "light",
   "displayName": "Light",
   "description": "Work with your Light finance data: bills, invoices, cards, ledger, reports and Light's own playbooks. Sign in with your Light account.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "logo": "assets/logo.png",
   "author": { "name": "Light", "url": "https://light.inc" },
   "homepage": "https://light.inc",
@@ -11,8 +11,8 @@
   "license": "MIT",
   "keywords": ["finance", "accounting", "erp", "invoices", "mcp"],
   "suggestedPrompts": [
-    "Which bills are due this week?",
-    "Summarise last month's card spend by team",
+    "Which Light bills are due this week?",
+    "Summarise last month's card spend by team in Light",
     "How do I set up an approval flow in Light?"
   ]
 }

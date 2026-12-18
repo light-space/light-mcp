@@ -86,4 +86,4 @@ Then open `/plugin` in `agy`, pick **light** and choose **Sign in**.
 
 ## License
 
-MIT
+MIT, see [LICENSE](LICENSE).
